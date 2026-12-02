@@ -143,6 +143,13 @@ check_http(hf, "cg_id_mapping archive",
            method = "HEAD")
 check_call(hf, "crypto_crosswalk()", crypto_crosswalk(refresh = TRUE, quiet = TRUE),
            min_rows(10000, c("uid", "cmc_id", "cg_id", "match_confidence")))
+check_call(hf, "crypto_factors()", crypto_factors(refresh = TRUE, quiet = TRUE),
+           min_rows(600, c("week_start", "CMKT", "CSIZE", "CMOM", "RF")),
+           warn_if = function(x) if (is.na(attr(x, "published_at")))
+             "factors/coverage.json unavailable (no published_at)")
+check_call(hf, "crypto_test_portfolios(passive)",
+           crypto_test_portfolios(type = "passive", refresh = TRUE, quiet = TRUE),
+           min_rows(10000, c("week_start", "index", "lag", "ret")))
 
 # ---- Report ------------------------------------------------------------------
 res <- do.call(rbind, results)

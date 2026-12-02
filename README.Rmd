@@ -49,6 +49,7 @@ Since version 3.0.0 the package also draws on [CoinGecko](https://www.coingecko.
 - `cg_list()`, `cg_listings()`, `cg_info()` the CoinGecko coin universe (including dead coins via `cg_id_mapping()`), a full current snapshot with prices, and coin metadata
 - `cg_history()` and `cg_history_by_id()` daily close, volume and market cap for the full lifetime of each coin (USD), plus daily OHLC for the last 30 days
 - `crypto_crosswalk()` links CoinMarketCap ids to CoinGecko ids, including dead coins, from the weekly [Open Crypto Pricing](https://opencryptopricing.com) crosswalk (CC BY 4.0)
+- `crypto_factors()` and `crypto_test_portfolios()` download the weekly Open Crypto Pricing factors (market, size, momentum) and test portfolios (CC BY 4.0)
 
 See `vignette("coingecko-integration")` for a walkthrough and `vignette("cg-vs-cmc")` for matching and reconciling the two sources.
 

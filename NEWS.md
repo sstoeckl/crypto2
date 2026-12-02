@@ -1,3 +1,15 @@
+# crypto2 (development version)
+
+* New `crypto_factors()` downloads the Open Crypto Pricing factors (market,
+  size, momentum, risk-free rate): weekly on eight week calendars and with a
+  one-day implementation lag, daily and monthly, plus all-coin and Liu et
+  al. (2022) series for comparison. The factors are read from the published
+  CSV files, so they match the website exactly.
+* New `crypto_test_portfolios()` downloads the matching test assets:
+  characteristic-sorted quintile and long-short portfolios, and 18 passive
+  investable portfolios (needs 'arrow').
+* New vignette `vignette("factors")`, including a three-line alpha test.
+
 # crypto2 3.0.1
 
 * `cg_history()` and `cg_history_by_id()` take close, volume and market cap
