@@ -19,6 +19,8 @@
   current listings (CoinGecko)
 - [`crypto_crosswalk()`](https://www.sebastianstoeckl.com/crypto2/dev/reference/crypto_crosswalk.md)
   : Crosswalk between CoinMarketCap and CoinGecko coin ids
+- [`crypto_factors()`](https://www.sebastianstoeckl.com/crypto2/dev/reference/crypto_factors.md)
+  : Open Crypto Pricing factors
 - [`crypto_global_quotes()`](https://www.sebastianstoeckl.com/crypto2/dev/reference/crypto_global_quotes.md)
   : Retrieves historical quotes for the global aggregate market
 - [`crypto_history()`](https://www.sebastianstoeckl.com/crypto2/dev/reference/crypto_history.md)
@@ -32,6 +34,8 @@
 - [`crypto_listings()`](https://www.sebastianstoeckl.com/crypto2/dev/reference/crypto_listings.md)
   : Retrieves name, CMC id, symbol, slug, rank, an activity flag as well
   as activity dates on CMC for all coins
+- [`crypto_test_portfolios()`](https://www.sebastianstoeckl.com/crypto2/dev/reference/crypto_test_portfolios.md)
+  : Open Crypto Pricing test portfolios
 - [`exchange_info()`](https://www.sebastianstoeckl.com/crypto2/dev/reference/exchange_info.md)
   : Retrieves info
   (urls,logo,description,tags,platform,date_added,notice,status) on CMC

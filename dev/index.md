@@ -67,6 +67,11 @@ the same column names as their CMC counterparts:
   links CoinMarketCap ids to CoinGecko ids, including dead coins, from
   the weekly [Open Crypto Pricing](https://opencryptopricing.com)
   crosswalk (CC BY 4.0)
+- [`crypto_factors()`](https://www.sebastianstoeckl.com/crypto2/dev/reference/crypto_factors.md)
+  and
+  [`crypto_test_portfolios()`](https://www.sebastianstoeckl.com/crypto2/dev/reference/crypto_test_portfolios.md)
+  download the weekly Open Crypto Pricing factors (market, size,
+  momentum) and test portfolios (CC BY 4.0)
 
 See
 [`vignette("coingecko-integration")`](https://www.sebastianstoeckl.com/crypto2/dev/articles/coingecko-integration.md)

@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">crypto2</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">3.0.1</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">3.0.1.9000</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -21,6 +21,7 @@
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles"><li><a class="dropdown-item" href="../articles/cg-vs-cmc.html">CMC vs CoinGecko: matching and reconciling</a></li>
     <li><a class="dropdown-item" href="../articles/coingecko-integration.html">CoinGecko integration: a second source for crypto2</a></li>
     <li><a class="dropdown-item" href="../articles/coingecko-pro-backfill.html">CoinGecko Pro backfill: one-shot survivorship-bias archive</a></li>
+    <li><a class="dropdown-item" href="../articles/factors.html">Crypto factors and test portfolios</a></li>
   </ul></li>
 <li class="active nav-item"><a class="nav-link" href="../news/index.html">Changelog</a></li>
       </ul><ul class="navbar-nav"><li class="nav-item"><form class="form-inline" role="search">
@@ -38,6 +39,12 @@
       <small>Source: <a href="https://github.com/sstoeckl/crypto2/blob/dev/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="development version" id="crypto2-development-version">crypto2 (development version)<a class="anchor" aria-label="anchor" href="#crypto2-development-version"></a></h2>
+<ul><li>New <code><a href="../reference/crypto_factors.html">crypto_factors()</a></code> downloads the Open Crypto Pricing factors (market, size, momentum, risk-free rate): weekly on eight week calendars and with a one-day implementation lag, daily and monthly, plus all-coin and Liu et al. (2022) series for comparison. The factors are read from the published CSV files, so they match the website exactly.</li>
+<li>New <code><a href="../reference/crypto_test_portfolios.html">crypto_test_portfolios()</a></code> downloads the matching test assets: characteristic-sorted quintile and long-short portfolios, and 18 passive investable portfolios (needs ‘arrow’).</li>
+<li>New vignette <code><a href="../articles/factors.html">vignette("factors")</a></code>, including a three-line alpha test.</li>
+</ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="3.0.1" id="crypto2-301">crypto2 3.0.1<a class="anchor" aria-label="anchor" href="#crypto2-301"></a></h2>
 <ul><li>
